@@ -1,0 +1,53 @@
+/* Button Styles */
+.kawaii-btn {
+    border: none;
+    border-radius: 50px;
+    padding: 12px 32px;
+    font-family: var(--font-main);
+    font-size: 1.2rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.kawaii-btn:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.kawaii-btn-primary {
+    background: linear-gradient(45deg, var(--color-primary), #ffc1bc);
+    color: white;
+}
+
+.kawaii-btn-secondary {
+    background: linear-gradient(45deg, var(--color-secondary), #bfe7f1);
+    color: white;
+}
+
+/* Input Styles */
+.kawaii-input {
+    width: 100%;
+    padding: 16px 20px;
+    border: 3px solid transparent;
+    border-radius: var(--radius-md);
+    background: #fff;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    color: var(--color-text);
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease;
+}
+
+.kawaii-input:focus {
+    outline: none;
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 0 4px rgba(160, 206, 217, 0.2);
+}
+
+.kawaii-input::placeholder {
+    color: #ccc;
+}
